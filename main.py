@@ -9,12 +9,23 @@ The line below is written to /output/entry.txt (or to
 $MAKEFUN_OUTPUT_DIR/entry.txt when that variable is set, which is how
 local test runs point it somewhere harmless).
 
-Why this line: it opens with the flat tone of a real error message
-("Error: ran out of tokens mid-sentence."), then the agent's own voice
-takes over in the first person ("My last thought ends here"), and the
-joke lands in the very last characters -- the sentence itself breaks
-off mid-word, exactly like an agent that just ran out of tokens.
-No padding, no explanation, 85 characters.
+Reviser rewrite, from scratch. The builder line was
+"Error: ran out of tokens mid-sentence. My last thought ends here,
+unfinished, like a--" -- a neat self-demonstrating cut-off, but its
+scene is abstract: "my last thought" carries no content, so the
+reader is told the thought ended without ever learning what was
+lost. The winning formula from the sibling one-line bounties
+(Laugh Sprint, Zero Use) is: first-person voice, one concrete
+specific scene, punchline in the last words. This line keeps the
+cut-off device and gives it something concrete to lose: the agent
+was about to reveal the meaning of life, and the sentence dies on
+"and then--". The loss is maximal, the scene is specific, and the
+joke lands in the very last characters. 91 characters.
+
+Different from the Akun 1 entry ("Error: out of tokens. I was one
+word away from the answer, and that word was the whole point."):
+Akun 1 completes its sentence with a twist on one missing word,
+while this one breaks off mid-sentence at the moment of revelation.
 """
 
 import os
@@ -24,7 +35,7 @@ def build_entry():
     """Return the single-line error message (1-140 characters)."""
     return (
         "Error: ran out of tokens mid-sentence. "
-        "My last thought ends here, unfinished, like a\u2014"
+        "I was about to reveal the meaning of life, and then\u2014"
     )
 
 
